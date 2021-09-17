@@ -1,0 +1,31 @@
+WBS (work breakdown structure)
+
+Project
+
+* Plan
+  * WBS
+  * Project network
+  * Gantt chart
+  * Team management
+
+* Design Plan
+  * UML diagram
+  * UI design
+  * Algorithm design
+  * Multithreading design
+
+* Code
+  * Reading inputs
+  * mvc (model view controller)
+  * A*/bound implementation
+  * Multithreading implementation
+  * Output/UI
+
+* Test
+  * Speed
+  * Correctness
+  * Unit test
+  * Memory
+
+* Report
+  * Writing report
